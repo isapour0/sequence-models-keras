@@ -1,0 +1,7 @@
+tensorflow[and-cuda]
+pandas
+pyarrow
+matplotlib
+scikit-learn
+jupyter
+ipykernel
